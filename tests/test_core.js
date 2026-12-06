@@ -1,6 +1,6 @@
 const assert = require("assert");
-const C = require("../core.js");
-const T = require("../templates.js");
+const C = require("../assets/js/core.js");
+const T = require("../assets/js/templates.js");
 
 // templates: at least six, all clean, all round-trip through Markdown and JSON
 assert.ok(T.length >= 6, "six or more templates");
