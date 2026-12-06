@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Grok Bot Builder · plan a bot step by step (unofficial)</title>
+  <meta name="description" content="A step-by-step wizard for planning an AI assistant bot: job, persona, who it listens to, hard rules, apps, routines and skills. Copy-ready instructions, quality checker, Markdown and JSON export.">
+  <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="top">
+    <div class="wrap">
+      <p class="eyebrow">Plan it before you build it</p>
+      <h1>Grok Bot Builder</h1>
+      <p class="lede">Answer a few questions and get a clean, copy-ready setup: description, instructions, routine prompts and a summary card.</p>
+    </div>
+  </header>
+
+  <div class="wrap shell">
+    <nav class="steps" id="steps" aria-label="Wizard steps"></nav>
+    <main class="main">
+      <section id="stage" class="stage" aria-live="polite"></section>
+      <div class="pager">
+        <button type="button" class="btn" id="prev">Back</button>
+        <span class="muted" id="stepcount"></span>
+        <button type="button" class="btn primary" id="next">Next</button>
+      </div>
+    </main>
+    <aside class="side">
+      <div class="score" id="score"></div>
+      <h2>Live preview</h2>
+      <pre class="preview" id="preview" aria-label="Live instructions preview"></pre>
+    </aside>
+  </div>
+
+  <footer class="wrap foot">
+    <p>Unofficial fan project, not affiliated with xAI or Grok.</p>
+    <p class="small">Everything runs in your browser. Your draft is saved only on this device. <a href="https://github.com/Bigo47025/grok-bot-builder">Source code</a> · MIT license.</p>
+  </footer>
+  <script src="core.js"></script>
+  <script src="templates.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
